@@ -1,0 +1,1 @@
+PROYECTO ARCOR\n\nArchivos: index.html, chocolates.html, golosinas.html, alimentos.html, style.css, script.js y carpeta imagenes.\nAbrir index.html para ver el sitio.\nLas imágenes son ilustrativas, no fotografías oficiales.\nInformación institucional basada en https://www.arcor.com/es/nuestra-historia y https://www.arcor.com/ar/quienes-somos\n
